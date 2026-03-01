@@ -211,7 +211,7 @@ export default function TikTokToolPage() {
                             </DialogHeader>
                             <div className="flex justify-center py-4">
                                 <div className="p-4 bg-white rounded-xl shadow-sm">
-                                    <QRCodeSVG value="https://example.com/tiktok-vip-donate" size={150} />
+                                    <QRCodeSVG value="https://buymeacoffee.com/tftool.art" size={150} />
                                 </div>
                             </div>
                             <DialogFooter className="sm:justify-between items-center flex-row">
